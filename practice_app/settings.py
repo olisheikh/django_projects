@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     "tweets",
     "restaurant",
     'student',
+    'many_to_one',
 ]
 
 MIDDLEWARE = [
