@@ -6,8 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="8ea232e7-1e64-474a-b8ec-16cc17294c7b" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tweets/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/tweets/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tweets/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/tweets/models.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,6 +27,65 @@
     &quot;accountId&quot;: &quot;4e79ede3-5343-49a8-8922-38998d62cf2f&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.731239167816648" />
+      <entry key="MS500" value="3.7030727396539267" />
+      <entry key="S2" value="5.089217525727154" />
+      <entry key="S5" value="9.377771355847834" />
+      <entry key="S10" value="19.663083838407754" />
+      <entry key="S30" value="46.12675857208426" />
+      <entry key="S60" value="60.66223033958934" />
+      <entry key="M2" value="70.28252862841425" />
+      <entry key="M5" value="77.6692451887344" />
+      <entry key="M10" value="88.75703840730087" />
+      <entry key="M15" value="106.51191348389487" />
+      <entry key="M30" value="167.406450450003" />
+      <entry key="H1" value="250.40392599573875" />
+      <entry key="H2" value="322.8885932730419" />
+      <entry key="H4" value="371.4873626460608" />
+      <entry key="D1" value="420.21853210672646" />
+      <entry key="W1" value="429.43713945839465" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.9180838712915646E-225" />
+      <entry key="S10" value="5.401929165855052E-113" />
+      <entry key="S30" value="3.780213206588534E-38" />
+      <entry key="S60" value="1.9442770395672826E-19" />
+      <entry key="M2" value="4.409395695066687E-10" />
+      <entry key="M5" value="1.8103044938745208E-4" />
+      <entry key="M10" value="0.013454755642056506" />
+      <entry key="M15" value="0.056569700117452514" />
+      <entry key="M30" value="0.2378438565896801" />
+      <entry key="H1" value="0.4876923790563891" />
+      <entry key="H2" value="0.6983497541034769" />
+      <entry key="H4" value="0.8356732340475418" />
+      <entry key="D1" value="0.9705235587800383" />
+      <entry key="W1" value="0.995734892690097" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.7074046865855803" />
+      <entry key="MS500" value="3.68600498542176" />
+      <entry key="S2" value="4.862465889643885" />
+      <entry key="S5" value="9.076947867485002" />
+      <entry key="S10" value="19.42497700865159" />
+      <entry key="S30" value="46.0142442449007" />
+      <entry key="S60" value="60.60011822441652" />
+      <entry key="M2" value="70.2498014050026" />
+      <entry key="M5" value="77.65587554928153" />
+      <entry key="M10" value="88.76284541993307" />
+      <entry key="M15" value="106.5613453982155" />
+      <entry key="M30" value="167.63551685922303" />
+      <entry key="H1" value="250.88303640488405" />
+      <entry key="H2" value="323.5807167096346" />
+      <entry key="H4" value="372.3192604723531" />
+      <entry key="D1" value="421.18831461220356" />
+      <entry key="W1" value="430.4327654502507" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
@@ -37,28 +94,57 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/models&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/torikulislamoli/Library/CloudStorage/GoogleDrive-olisheikh707@gmail.com/My Drive/Torikul Islam Oli/Code/Projects/Django/practice&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feature/restaurant",
+    "last_opened_file_path": "/Users/torikulislamoli/Library/CloudStorage/GoogleDrive-olisheikh707@gmail.com/My Drive/Torikul Islam Oli/Code/Projects/Django/practice",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
+  <component name="RunManager">
+    <configuration name="practice" type="Python.DjangoServer" factoryName="Django server">
+      <module name="practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10968.92" />
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.206" />
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
       </set>
     </attachedChunks>
   </component>
@@ -71,6 +157,7 @@
       <updated>1765299383070</updated>
       <workItem from="1792573228364" duration="2898000" />
       <workItem from="1793737364968" duration="39000" />
+      <workItem from="1794984248670" duration="32000" />
     </task>
     <servers />
   </component>

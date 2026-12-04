@@ -38,6 +38,9 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "tweets",
+    "restaurant",
+    'student',
+    'many_to_one',
 ]
 
 MIDDLEWARE = [
